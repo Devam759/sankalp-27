@@ -2,8 +2,8 @@ export const PAPER_SUBMISSION_LINK = 'https://cmt3.research.microsoft.com/JKLUSA
 
 export const conferenceDates = [
   { label: 'Call for Papers Opens', date: '19 August 2026' },
-  { label: 'Full Paper Submission Deadline', date: '30 November 2026' },
-  { label: 'Notification of Acceptance', date: '20 December 2026' },
+  { label: 'Full Paper Submission Deadline', date: '20 December 2026' },
+  { label: 'Notification of Acceptance', date: '15 January 2027' },
   { label: 'Camera Ready Submission', date: '31 January 2027' },
   { label: 'Conference Dates', date: '12-13 March 2027' },
 ];

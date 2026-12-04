@@ -457,7 +457,7 @@ export default function HomeClient() {
                 {[
                   'Call for Papers opens on 19 August 2026',
                   'Scopus-Indexed Proceedings Publication',
-                  'Full paper submission deadline: 30 November 2026',
+                  'Full paper submission deadline: 20 December 2026',
                   'Conference mode: Hybrid',
                   'Registration details announced'
                 ].map((info, i) => (
