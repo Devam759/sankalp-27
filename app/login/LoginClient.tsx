@@ -107,41 +107,14 @@ export default function LoginClient() {
         
         {/* Header Logos & Branding */}
         <div className="text-center mb-8">
-          {/* Logo Row: JKLU | SANKALP Emblem | ASIA UNIVERSITY */}
-          <div className="flex items-center justify-center gap-4 sm:gap-6 mb-6">
-            {/* JKLU Logo */}
-            <a href="https://jklu.edu.in" target="_blank" rel="noopener noreferrer" className="hover:opacity-90 transition-opacity flex items-center">
-              <img
-                src="https://res.cloudinary.com/flufexsc/image/upload/v1787147488/sankalp/logos/jklu_logo.webp"
-                alt="JK Lakshmipat University (JKLU) Jaipur Official Logo"
-                title="JK Lakshmipat University (JKLU) Jaipur Official Logo"
-                className="h-14 sm:h-16 w-auto object-contain"
-              />
-            </a>
-
-            <div className="h-10 w-px bg-slate-200" />
-
-            {/* SANKALP Logo */}
-            <div className="flex items-center">
-              <img
-                src="https://res.cloudinary.com/flufexsc/image/upload/f_auto,q_auto/v1788342919/sankalp/logos/Sankalp_Logo_Lightbg.png"
-                alt="SANKALP 2027 Official Logo - JK Lakshmipat University"
-                title="SANKALP 2027 Official Logo - JK Lakshmipat University"
-                className="h-14 sm:h-16 w-auto object-contain"
-              />
-            </div>
-
-            <div className="h-10 w-px bg-slate-200" />
-
-            {/* Asia University Logo */}
-            <div className="hover:opacity-90 transition-opacity flex items-center">
-              <img
-                src="https://res.cloudinary.com/flufexsc/image/upload/v1787147485/sankalp/logos/Asia_University_Logo.webp"
-                alt="Asia University, Taiwan Official Logo | JKLU SANKALP 2027"
-                title="Asia University, Taiwan Official Logo | JKLU SANKALP 2027"
-                className="h-14 sm:h-16 w-auto object-contain"
-              />
-            </div>
+          {/* SANKALP Logo */}
+          <div className="flex items-center justify-center mb-6">
+            <img
+              src="https://res.cloudinary.com/flufexsc/image/upload/f_auto,q_auto/v1788342919/sankalp/logos/Sankalp_Logo_Lightbg.png"
+              alt="SANKALP 2027 Official Logo - JK Lakshmipat University"
+              title="SANKALP 2027 Official Logo - JK Lakshmipat University"
+              className="h-20 sm:h-24 w-auto object-contain"
+            />
           </div>
 
           <div className="flex flex-col select-none items-center mb-3">
