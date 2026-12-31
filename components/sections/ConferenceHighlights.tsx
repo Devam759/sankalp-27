@@ -67,13 +67,13 @@ const highlightItems: HighlightItem[] = [
     description:
       'Rigorous double-blind evaluated paper presentations across six core domain tracks.',
     highlights: [
-      'Springer LNCS & Scopus publication',
+      'Proceedings & Scopus-indexed publication',
       'Oral and interactive poster tracks',
       'Expert reviewer feedback',
     ],
     metrics: [
       { label: 'Review', value: 'Double-Blind Peer Review' },
-      { label: 'Indexing', value: 'Scopus & Springer' },
+      { label: 'Indexing', value: 'Scopus' },
       { label: 'Tracks', value: '6 Domain Tracks' },
     ],
     accentTag: 'Peer Reviewed',
@@ -121,7 +121,6 @@ const highlightItems: HighlightItem[] = [
   {
     id: 'awards',
     category: 'Awards',
-    badge: 'Springer LNCS',
     title: 'Best Paper Awards',
     headline: 'Honoring Exceptional Scientific Impact',
     description:
@@ -129,12 +128,12 @@ const highlightItems: HighlightItem[] = [
     highlights: [
       'Evaluated by an international jury',
       'Best Paper & Student Paper honors',
-      'Springer LNCS publication inclusion',
+      'Conference proceedings publication inclusion',
     ],
     metrics: [
       { label: 'Recognition', value: 'Best Paper & Student Awards' },
       { label: 'Jury', value: 'International Committee' },
-      { label: 'Publication', value: 'Springer LNCS' },
+      { label: 'Publication', value: 'Conference Proceedings' },
     ],
     accentTag: 'Honors & Medals',
   },

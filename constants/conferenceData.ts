@@ -2,9 +2,9 @@ export const PAPER_SUBMISSION_LINK = 'https://cmt3.research.microsoft.com/JKLUSA
 
 export const conferenceDates = [
   { label: 'Call for Papers Opens', date: '19 August 2026' },
-  { label: 'Full Paper Submission Deadline', date: '20 December 2026' },
-  { label: 'Notification of Acceptance', date: '15 January 2027' },
-  { label: 'Camera Ready Submission', date: '31 January 2027' },
+  { label: 'Full Paper Submission Deadline', date: '15 January 2027 (Hard Deadline)' },
+  { label: 'Notification of Acceptance', date: '10 February 2027' },
+  { label: 'Camera Ready Submission', date: '25 February 2027' },
   { label: 'Conference Dates', date: '12-13 March 2027' },
 ];
 
@@ -204,9 +204,9 @@ export const speakers = {
   keynote: [
     {
       name: 'Prof. Arun Patil',
-      role: 'Director (L&T)',
-      university: 'Curtin University',
-      location: 'Singapore',
+      role: 'Vice Chancellor',
+      university: 'DY Patil University',
+      location: 'India',
       image: 'https://res.cloudinary.com/flufexsc/image/upload/v1787147537/sankalp/Images/speakers/arun_patil.webp',
       linkedin: 'https://www.linkedin.com/in/professor-dr-arun-patil-83660a/'
     },
@@ -233,7 +233,7 @@ export const advisoryBoard = {
   international: [
     { name: 'Prof. Wassim Haddad', title: 'Professor, Georgia Institute of Technology, US' },
     { name: 'Prof. Ravi Vatrapu', title: 'Toronto Metropolitan University, Ontario, Canada', linkedin: 'https://www.linkedin.com/in/ravi-vatrapu-a86a0b5/' },
-    { name: 'Prof. Arun Patil', title: 'Director (L&T), Curtin University, Singapore', linkedin: 'https://www.linkedin.com/in/professor-dr-arun-patil-83660a/' },
+    { name: 'Prof. Arun Patil', title: 'Vice Chancellor, DY Patil University', linkedin: 'https://www.linkedin.com/in/professor-dr-arun-patil-83660a/' },
     { name: 'Prof. Priyadarsan Patra', title: 'Director, UMMA Board, University of Massachusetts, US', linkedin: 'https://www.linkedin.com/in/darshanpatra/' },
     { name: 'Prof. Abid Hussain', title: 'Department of Digitalization, Copenhagen Business School, Denmark' },
     { name: 'Prof. Vinod Kumar Shukla', title: 'Associate Dean, Amity University Dubai, UAE', linkedin: 'https://www.linkedin.com/in/vinodshukla/' },
@@ -346,7 +346,6 @@ export const organizingSubCommittees: InternalCommittee[] = [
     members: [
       { role: 'Chair', name: 'Prof. Umesh Gupta', designation: 'Professor', affiliation: 'Applied Science' },
       { role: 'Lead', name: 'Mr. Gaurav Raj', designation: 'Assistant Professor', affiliation: 'Computer Science & Engineering' },
-      { role: 'Member', name: 'Dr. Rabia Kamra', designation: 'Assistant Professor', affiliation: 'Applied Science' },
       { role: 'Member', name: 'Dr. Megha Sahu', designation: 'Assistant Professor', affiliation: 'Electronics and Communication Engg' },
       { role: 'Member', name: 'Dr. Mayank Kumar Kundalwal', designation: 'Assistant Professor', affiliation: 'Computer Science & Engineering' },
       { role: 'Member', name: 'Mr. Ashutosh Kumar', designation: 'Assistant Professor', affiliation: 'Computer Science & Engineering' }

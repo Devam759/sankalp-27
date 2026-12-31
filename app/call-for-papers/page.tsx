@@ -4,7 +4,7 @@ import JsonLd from '@/components/seo/JsonLd';
 
 export const metadata: Metadata = {
   title: { absolute: "Call for Papers | JKLU SANKALP 2027" },
-  description: "Submit your original research to JKLU SANKALP 2027 International Conference at JKLU Jaipur. Tracks include Sustainable AI, Data Science, Smart Healthcare, VLSI, and HPC. Springer LNCS Series / Scopus indexing opportunities.",
+  description: "Submit your original research to JKLU SANKALP 2027 International Conference at JKLU Jaipur. Tracks include Sustainable AI, Data Science, Smart Healthcare, VLSI, and HPC. Scopus indexing opportunities.",
   alternates: {
     canonical: 'https://sankalp.jklu.edu.in/call-for-papers',
   },
@@ -12,7 +12,6 @@ export const metadata: Metadata = {
     "Call for Papers 2027",
     "JKLU SANKALP 2027 Call for Papers",
     "Sankalp Call for Papers",
-    "Springer LNCS Conference",
     "Scopus Indexed Conference Call for Papers",
     "Sustainable AI Research Papers",
     "Data Science Conference Submission",
@@ -24,7 +23,6 @@ export const metadata: Metadata = {
     "submit paper AI conference 2027",
     "call for papers data science 2027",
     "Scopus indexed call for papers jaipur",
-    "Springer LNCS call for papers india",
     "call for papers VLSI conference",
     "call for papers machine learning",
     "call for papers IoT conference india",
@@ -46,7 +44,7 @@ export const metadata: Metadata = {
         url: 'https://res.cloudinary.com/flufexsc/image/upload/v1787147492/sankalp/Images/call_for_papers.jpg',
         width: 1200,
         height: 630,
-        alt: 'JKLU SANKALP 2027 Call for Papers - Academic Research Presentation & Springer LNCS Session',
+        alt: 'JKLU SANKALP 2027 Call for Papers - Academic Research Presentation Session',
       },
     ],
   },

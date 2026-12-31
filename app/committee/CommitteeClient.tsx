@@ -12,7 +12,7 @@ import { committeeMembers, advisoryBoard, organizingSubCommittees, MEMBER_LINKED
 import { LinkedInIcon } from '@/components/ui/Icons';
 
 const institutions = [
-  'Georgia Institute of Technology', 'Toronto Metropolitan University', 'Curtin University',
+  'Georgia Institute of Technology', 'Toronto Metropolitan University', 'DY Patil University',
   'University of Massachusetts', 'Copenhagen Business School', 'Amity University Dubai',
   'University of Arad', 'University of Greater Manchester', 'Universidad Autónoma de Tamaulipas',
   'Goldsmiths, University of London', 'NVIDIA', 'Monash University', 'Google',

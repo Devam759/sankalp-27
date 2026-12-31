@@ -184,8 +184,8 @@ export default function CallForPapersClient() {
               <Reveal variant="right" className="relative aspect-[16/10] border border-slate-200 rounded-lg overflow-hidden shadow-2xs bg-white">
                 <Image
                   src="https://res.cloudinary.com/flufexsc/image/upload/v1787147492/sankalp/Images/call_for_papers.jpg"
-                  alt="JKLU SANKALP 2027 Call for Papers - Academic Research Presentation & Springer LNCS Session"
-                  title="JKLU SANKALP 2027 Call for Papers - Academic Research Presentation & Springer LNCS Session"
+                  alt="JKLU SANKALP 2027 Call for Papers - Academic Research Presentation Session"
+                  title="JKLU SANKALP 2027 Call for Papers - Academic Research Presentation Session"
                   fill
                   priority
                   sizes="(max-width: 1024px) 100vw, 480px"
@@ -199,7 +199,7 @@ export default function CallForPapersClient() {
                   Publication Opportunities
                 </h4>
                 <p className="text-slate-700 text-sm leading-relaxed font-medium">
-                  Publication Opportunity in <strong>Springer Lecture Notes in Computer Science (LNCS) Series</strong> (Scopus Indexed - Approval Awaited). Extended versions of selected high-impact papers will also be recommended for fast-track publication in Scopus/SCI-indexed journals.
+                  Only selected papers will be recommended for Scopus/indexed journals (To be announced soon).
                 </p>
               </Reveal>
 
