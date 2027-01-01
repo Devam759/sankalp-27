@@ -326,7 +326,6 @@ export const organizingSubCommittees: InternalCommittee[] = [
       { role: 'Member', name: 'Dr. Surbhi Chhabra', designation: 'Assistant Professor', affiliation: 'Computer Science & Engineering' },
       { role: 'Member', name: 'Dr. Abhinav Kumar Khorwal', designation: 'Assistant Professor', affiliation: 'Applied Science' },
       { role: 'Member', name: 'Mr. Somesh Bang', designation: 'Marketing Head', affiliation: 'Computer Science & Engineering' },
-      { role: 'Member', name: 'Dr. Suprita Talnikar', designation: 'Assistant Professor', affiliation: 'Computer Science & Engineering' },
       { role: 'Member', name: 'Dr. Amar Nath Patra', designation: 'Associate Professor', affiliation: 'Computer Science & Engineering' }
     ]
   },
